@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
-  "cloc_version"       : "1.98",
-  "elapsed_seconds"    : 0.379314184188843,
+  "cloc_version"       : "2.06",
+  "elapsed_seconds"    : 0.611807107925415,
   "n_files"            : 735,
   "n_lines"            : 134914,
-  "files_per_second"   : 1937.70765934257,
-  "lines_per_second"   : 355678.763472849,
+  "files_per_second"   : 1201.35904025751,
+  "lines_per_second"   : 220517.21572422,
   "report_file"        : "../output/cloc-output.json"},
 "PHP" :{
   "nFiles": 492,
@@ -40,8 +40,8 @@
 "Vuejs Component" :{
   "nFiles": 9,
   "blank": 68,
-  "comment": 8,
-  "code": 471},
+  "comment": 3,
+  "code": 476},
 "ERB" :{
   "nFiles": 25,
   "blank": 55,
@@ -94,6 +94,6 @@
   "code": 0},
 "SUM": {
   "blank": 14126,
-  "comment": 39567,
-  "code": 81221,
+  "comment": 39562,
+  "code": 81226,
   "nFiles": 735} }
